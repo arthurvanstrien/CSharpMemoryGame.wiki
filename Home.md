@@ -26,6 +26,7 @@ The flow of the receiving game:
 7. Goes in receiving mode.
 8. Waits to receive the other player's card selections and displays them.
 10. Goes in sending mode.
-11. Sends the cards that are turned.<repeat step 7 - 11 until all cards are guessed>
+11. Sends the cards that are turned.
+<repeat step 7 - 11 until all cards are guessed>
 
 Both players game keep a list of the cards that are guessed and update the score from just the information of the cards that are turned by the other player. Both sides calculate if the turned cards are a match and updates scores and list accordingly to that.
