@@ -1,4 +1,5 @@
 Welcome to the CSharpMemoryGame wiki!
+This page briefly explains how the flow of the memory game works.
 
 <start game>
 *The flow of the hosting game:*  
@@ -16,7 +17,7 @@ Welcome to the CSharpMemoryGame wiki!
 12. Goes in receiving mode.  
 <repeat step 9 - 12 until all cards are guessed>  
 
-*The flow of the receiving game:*
+*The flow of the joining game:*
 1. joins a game.  
 2. goes in receiving mode   
 3. Waits for a list of cards.  
@@ -29,4 +30,5 @@ Welcome to the CSharpMemoryGame wiki!
 11. Sends the cards that are turned.  
 <repeat step 7 - 11 until all cards are guessed>  
 
+*Applies to both games:*
 Both players game keep a list of the cards that are guessed and update the score from just the information of the cards that are turned by the other player. Both sides calculate if the turned cards are a match and updates scores and list accordingly to that.
