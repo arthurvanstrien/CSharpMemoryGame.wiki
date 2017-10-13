@@ -2,7 +2,7 @@ Welcome to the CSharpMemoryGame wiki!
 
 <start game>
 The flow of the hosting game:
-1. generates the card layout.
+1. generates the card layout. 
 2. goes in receiving mode 
 3. Waits for a player to connect.
 4. Another player connects.
